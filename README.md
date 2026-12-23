@@ -37,7 +37,6 @@ Currently Enrolled
 *   Built utilizing tools such as Python, Pandas, and data visualization libraries.
 
 ### Car Sales Analytics
-*GitHub Repository: [github.com/rachiittt/Car_Sales_Analytics](https://github.com/rachiittt/Car_Sales_Analytics)*
 *   Designed and developed an interactive dashboard to analyze car sales data across multiple dimensions including model, region, and time period.
 *   Identified top-performing vehicle models and regional sales trends to support data-driven business decisions.
 *   **Tools:** Tableau, Data Analytics
@@ -58,4 +57,4 @@ Problem-Solving, Critical Thinking, Communication, Presentation, Time Management
 ## Profiles & Links
 
 *   **GitHub:** [github.com/rachiittt](https://github.com/rachiittt)
-*   **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
+*   **LinkedIn:** [linkedin.com/in/rachit-singh-417221329](https://www.linkedin.com/in/rachit-singh-417221329/)
